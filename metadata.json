@@ -1,0 +1,6 @@
+{
+  "name": "Criterio",
+  "description": "Landing page oficial de Criterio. Gestión integral de after parties oficiales de grandes giras de conciertos en España.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
